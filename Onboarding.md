@@ -1,0 +1,17 @@
+If you do not have a GitHub account, go ahead and create one via https://github.com/signup when you signup use your privat/personal email ✉️.
+
+Once you have created your account please go to your profile and add your name and a picture of you 😊 : https://github.com/settings/profile
+
+<img src="https://user-images.githubusercontent.com/1661688/154478101-45523560-1ca6-48b6-9279-43cfd05d5986.jpg" width="75%" alt="profile" />
+
+Now you should go to your account and add your work email with `youremail@cellpointmobile.com` 🏢 (as that is our primary domain in our identity provider). https://github.com/settings/emails
+
+<img src="https://user-images.githubusercontent.com/1661688/154478944-c04c75c1-9ff8-4cba-aa17-69dfb75d068c.png" width="75%" alt="email" />
+
+Last thing before joining the CellPoint Digital GitHub organization, you need to add two factor authentication 🔒 https://github.com/settings/two_factor_authentication/setup/intro
+
+Now you are ready to be invited or adopted into the CellPoint Digital GitHub organization 👏
+
+To do so you have to ask to join our GitHub on Google Groups, by going this website https://groups.google.com/a/cellpointmobile.com/g/github and hitting the "Ask to Join" button
+
+Once you have been approved than you should be able to join our GitHub Organization by logging in with your `youremail@cellpointmobile.com` Google account on this link https://github.com/orgs/cellpointdigital/sso
