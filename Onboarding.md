@@ -15,3 +15,9 @@ Now you are ready to be invited or adopted into the CellPoint Digital GitHub org
 To do so you have to ask to join our GitHub on Google Groups, by going this website https://groups.google.com/a/cellpointmobile.com/g/github and hitting the "Ask to Join" button
 
 Once you have been approved than you should be able to join our GitHub Organization by logging in with your `youremail@cellpointmobile.com` Google account on this link https://github.com/orgs/cellpointdigital/sso
+
+In case you experience problems with the sso login, try to:
+1. Open a chrome browser in incognito mode
+2. Login to your google cellpointmobile account in this browser
+3. Retry the link: https://github.com/orgs/cellpointdigital/sso
+
