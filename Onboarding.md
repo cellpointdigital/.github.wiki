@@ -4,7 +4,7 @@ Once you have created your account please go to your profile and add your name a
 
 <img src="https://user-images.githubusercontent.com/1661688/154478101-45523560-1ca6-48b6-9279-43cfd05d5986.jpg" width="75%" alt="profile" />
 
-Now you should go to your account and add your work email with `youremail@cellpointmobile.com` 🏢 (as that is our primary domain in our identity provider). https://github.com/settings/emails
+Now you should go to your account and add your work email with `youremail@cellpointmobile.com` 🏢 (as that is our primary domain in our identity provider). https://github.com/settings/emails. This is an important step, please perform this step! 
 
 <img src="https://user-images.githubusercontent.com/1661688/154478944-c04c75c1-9ff8-4cba-aa17-69dfb75d068c.png" width="75%" alt="email" />
 
