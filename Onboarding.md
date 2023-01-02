@@ -12,9 +12,9 @@ The last thing before joining the CellPoint Digital GitHub organization, you nee
 
 Now you are ready to be invited or adopted into the CellPoint Digital GitHub organization 👏
 
-To do so you have to ask to join our GitHub on Google Groups, by going to this website https://cellpointdigital.atlassian.net/servicedesk/customer/portal/19 and raising "Access request".
+To do so you have to go to this website https://cellpointdigital.atlassian.net/servicedesk/customer/portal/19 and raise "Access request".
 
-Once you have been approved it can take upto 24 hours before you will be able to join our GitHub Organization by logging in with your 
+Once you have been approved it can take up to 24 hours before you will be able to join our GitHub Organization by logging in with your 
  `youremail@cellpointmobile.com` Google account by following this link https://github.com/orgs/cellpointdigital/sso
 
 In case you experience problems with the sso login, try to:
